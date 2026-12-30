@@ -24,7 +24,7 @@ Tick off steps and questions here as they are settled, and write each answer int
 - [x] The user agrees with the queue design in `docs/queue-and-library.md`.
 - [ ] Does the user agree with the proposals in `docs/accounts-and-hosting.md`? (Built as proposed for local accounts.)
 - [x] The name Etiqueue had no account or repository on GitHub on 2026-12-30.
-- [ ] Is the name free in the trademark registers? Check before publishing.
+- [x] Trademarks: the registers were not searched (TMview refuses automated requests; web searches found nothing). The user chose to proceed on 2026-12-30.
 - [ ] Licence wording: GPL-3.0 only, or "or any later version"? Building in pt-print's code rules out the second.
 - [ ] Can the user's router hold a local DNS entry for one host name?
 - [ ] Does another service already get certificates for the existing DuckDNS name?
