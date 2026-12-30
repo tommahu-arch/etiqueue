@@ -1,0 +1,21 @@
+/target
+
+# Secrets and local configuration: commit only example files.
+.env*
+/config.toml
+*.pem
+*.key
+
+# User data: the database, saved labels and personal pictures.
+*.db
+*.db-*
+*.sqlite*
+/data/
+label_desc.txt
+logo_start.png
+logo_end.png
+label_output.png
+
+# Editor and agent settings
+/.claude/
+/etiqueue-docs.tar.gz

@@ -1,0 +1,26 @@
+[package]
+name = "etiqueue-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "etiqueue"
+path = "src/main.rs"
+
+[dependencies]
+etiqueue-app = { workspace = true, features = ["ssr"] }
+etiqueue-core.workspace = true
+etiqueue-print = { path = "../etiqueue-print" }
+argon2.workspace = true
+axum.workspace = true
+getrandom.workspace = true
+sha2.workspace = true
+base64.workspace = true
+rusqlite.workspace = true
+serde_json.workspace = true
+leptos = { workspace = true, features = ["ssr"] }
+leptos_axum.workspace = true
+rust-embed.workspace = true
+thiserror.workspace = true
+tokio.workspace = true

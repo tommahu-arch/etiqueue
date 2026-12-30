@@ -1,0 +1,21 @@
+[package]
+name = "etiqueue-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+etiqueue-core.workspace = true
+leptos.workspace = true
+leptos_meta.workspace = true
+leptos_router.workspace = true
+js-sys.workspace = true
+web-sys.workspace = true
+http = { workspace = true, optional = true }
+leptos_axum = { workspace = true, optional = true }
+serde.workspace = true
+tokio = { workspace = true, optional = true }
+
+[features]
+hydrate = ["leptos/hydrate"]
+ssr = ["leptos/ssr", "leptos_meta/ssr", "leptos_router/ssr", "dep:tokio", "dep:http", "dep:leptos_axum"]

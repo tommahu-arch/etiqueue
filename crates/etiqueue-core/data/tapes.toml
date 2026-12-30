@@ -1,0 +1,9 @@
+# The starting tape list. Printable heights are Brother's values (docs/printing.md).
+[[tape]]
+name = "TZe-251"
+width_mm = 24.0
+printable_px = 128
+tape_color = "white"
+text_color = "black"
+kind = "laminated"
+roll_length_m = 8.0

@@ -1,0 +1,28 @@
+# /etc/systemd/system/etiqueue.service
+[Unit]
+Description=Etiqueue label queue
+After=network.target
+
+[Service]
+User=etiqueue
+Group=etiqueue
+EnvironmentFile=/etc/etiqueue.env
+ExecStart=/usr/local/bin/etiqueue
+StateDirectory=etiqueue
+StateDirectoryMode=0700
+Restart=on-failure
+# Time for a running strip to finish.
+TimeoutStopSec=200
+
+# The printer is a USB device, so don't add PrivateDevices here.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+
+[Install]
+WantedBy=multi-user.target

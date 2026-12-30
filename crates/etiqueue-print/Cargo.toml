@@ -1,0 +1,9 @@
+[package]
+name = "etiqueue-print"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+etiqueue-core.workspace = true
+thiserror.workspace = true

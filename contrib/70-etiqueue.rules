@@ -1,0 +1,3 @@
+# /etc/udev/rules.d/70-etiqueue.rules
+# Lets the service use a Brother PT-P710BT. Change the IDs for another printer.
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="04f9", ATTR{idProduct}=="20af", GROUP="etiqueue", MODE="0660"

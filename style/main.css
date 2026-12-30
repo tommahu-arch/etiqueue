@@ -1,0 +1,106 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 48rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+form,
+.confirmation {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: start;
+}
+
+.confirmation {
+  position: fixed;
+  z-index: 2;
+  inset: 1rem;
+  overflow: auto;
+  background: Canvas;
+  border: 2px solid;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+textarea {
+  display: block;
+  width: 20rem;
+  max-width: 100%;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+input[type="number"] {
+  width: 4rem;
+}
+
+/* Labels are shown black on white at half size, whatever the page's colours. */
+img.label {
+  height: 64px;
+  background: white;
+  border: 1px solid gray;
+}
+
+.strip {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.warning {
+  color: #c33;
+  font-weight: bold;
+}
+
+.hint {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: start;
+}
+
+img.source {
+  max-height: 8rem;
+  max-width: 100%;
+}
+
+/* Stays in view while the sliders below it are moved. */
+.preview {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  align-self: stretch;
+  min-width: 0;
+  background: Canvas;
+}
+
+.preview p {
+  margin: 0.25rem 0;
+}
+
+.link {
+  overflow-wrap: anywhere;
+  user-select: all;
+}

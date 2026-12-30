@@ -1,0 +1,2 @@
+# /etc/sysusers.d/etiqueue.conf
+u etiqueue - "Etiqueue" /var/lib/etiqueue
