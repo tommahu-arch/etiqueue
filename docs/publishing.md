@@ -1,6 +1,6 @@
 # Publishing and licence
 
-- **Name:** Etiqueue, chosen by the user (from "etiquette", a label, and "queue"). Use `etiqueue` for the crates, command, data folder and repository. A web search, crates.io, PyPI and npm showed no other use. GitHub and the trademark registers still need checking before publishing.
+- **Name:** Etiqueue, chosen by the user (from "etiquette", a label, and "queue"). Use `etiqueue` for the crates, command, data folder and repository. A web search, crates.io, PyPI and npm showed no other use. On 2026-12-30 GitHub had no account and no repository with the name. The trademark registers still need checking before publishing.
 - The project will be public on GitHub under **GPL-3.0**. Add the full licence text as `LICENSE`.
 - Every dependency and bundled asset (fonts, icons, scripts) must be compatible with GPL-3.0. Check crates automatically, for example with `cargo-deny`. Check the licence before adding one, and list bundled assets with their licences. Prefer the fonts installed on the system over bundling any.
 - Bundled assets: `crates/etiqueue-core/tests/fonts/LiberationSans-Regular.ttf` (tests only), SIL OFL 1.1, licence text beside it.
